@@ -1,0 +1,22 @@
+{
+  "name": "autoretopo",
+  "version": "1.0.0",
+  "description": "Automatic 3D model retopology using Blender headless",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild renderer/app.js --bundle --outfile=renderer/bundle.js --format=iife --platform=browser --target=es2020",
+    "start": "npm run build && electron .",
+    "dev": "npm run build && electron . --dev"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "meshoptimizer": "^1.1.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "esbuild": "^0.28.0"
+  },
+  "author": "AutoRetopo",
+  "license": "MIT"
+}
